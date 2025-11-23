@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: 0;
+}
+
+body {
+  max-width: 1200px;
+  min-height: 100vh;
+  padding: 10px;
+  background-color: #f9fafc;
+  margin: auto;
+}
